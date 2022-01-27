@@ -5,3 +5,5 @@ Thank you for your interest and happy LOS-ing :)
 We/I Plan on including more pages, such as guides for LOS programs and Tutorials.
 
 This page will be updated periodically as new features are developed.
+
+**LOS comes with ABSOLUTELY no warranty and can not be held liable for damages to your computer or hardware**
