@@ -1,0 +1,10 @@
+# Installing LOS
+To set your device up faster and easier, we would recommend downloading an iso image burner tool(such as <a href="https://rufus.ie/en/">rufus</a>) and our included iso image, Then <a href="https://softwarekeep.com/help-center/how-to-create-a-bootable-usb-using-rufus">burning it</a> to a blank USB thumb drive with at least 2GB of storage space. Make sure to see our list of supported devices before installing, otherwise it may not work as expected.
+
+**Please ensure you have the following items for the best experience**
+1. A moniter or display with 16 colors or more
+2. A CPU that is x86(32 bit) or x64(64 bit)
+3. PS/2 compatible Keyboard and Mouse
+4. At least a 2GB Hard drive or USB with the LOS operating system installed(CDs are not recommended as newer versions are inevitable)
+
+After inserting the drive and configuring the BIOS(Disable secure boot, Overclocking e.t.c) <!--, make sure to have a supported device and display-->. When your computer boots, you will be presented with the LOS GUI, complete with a mouse and desktop. This USB is now your hard drive! You can now use LOS in all of its glory. 
