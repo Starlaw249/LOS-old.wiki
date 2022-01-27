@@ -1,7 +1,7 @@
 <!--So you want to get LOS? You're in the right place! this document details how to set up and install LOS on your computer.-->
 
 # Installing LOS
-To set your device up faster and easier, we would recommend downloading an iso image burner tool(such as <a href="https://rufus.ie/en/">rufus</a>) and our included iso image, Then <a href="https://softwarekeep.com/help-center/how-to-create-a-bootable-usb-using-rufus">burning it</a> to a blank USB thumb drive with at least 2GB of storage space. Make sure to see our system requirements below or our list of supported devices at the bottom of this page before installing, otherwise, it may not work as expected.
+To set your device up faster and easier, we would recommend downloading an disk image burner tool(such as <a href="https://rufus.ie/en/">rufus</a>) and our included disk image(.img), Then <a href="https://softwarekeep.com/help-center/how-to-create-a-bootable-usb-using-rufus">burning it</a> to a blank USB thumb drive with at least 2GB of storage space. Make sure to see our system requirements below or our list of supported devices at the bottom of this page before installing, otherwise, it may not work as expected.
 
 ### System Requirements
 **Please ensure you have the following items for the best experience**
