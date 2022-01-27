@@ -1,5 +1,3 @@
-# Supported Devices List
-
 This is a document containing the minimum system requirements for LOS, as well as a list of tested devices and systems
 
 ***
